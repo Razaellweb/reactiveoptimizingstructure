@@ -1,31 +1,25 @@
 import React from 'react'
 import Link from "next/link";
 
-
 const CTA = () => {
   return (
-    <div className=" mt-[7rem] w-[97%] mx-auto md:mx-0 md:w-full bg-[#1c1c1c] py-[3rem] relative border border-[#262626] rounded-[1rem]">
-        <img
-            src="/Abstract-Design-2.png"
-            alt=""
-            className="absolute top-0 left-0 z-0"
-          />
-        <div className="w-[86%] md:w-[90%] mx-auto flex items-center flex-wrap justify-between">
-        <div className="w-[96%] md:w-[67%] left-0">
-          <h1 className="text-3xl md:text-3xl xl:text-4xl text-center md:text-left">
-            Start your financial journey with <span className="text-[#CAFF33]">GeekPay today! </span>
-          </h1>
-          <h1 className="text-base pt-3.5 text-[#B3B3B3] text-center md:text-left">
-            Ready to take control of your finances? Join GeekPay now, and let us help you achieve your financial goals with our tailored solutions and exceptional customer service
-          </h1>
+    <section className="mt-[7rem] w-[97%] mx-auto bg-card py-[3rem] border border-border rounded-lg">
+      <div className="w-[90%] md:w-[80%] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="w-full md:w-2/3 text-center md:text-left">
+          <h2 className="text-3xl md:text-4xl font-bold">
+            Ready to build your wealth with <span className="text-primary">savewise</span>?
+          </h2>
+          <p className="text-base pt-4 text-muted-foreground">
+            Join thousands of young Nigerians taking control of their finances. Start your journey today with automated savings, smart investments, and quick loans.
+          </p>
         </div>
-        <div className="w-fit right-0 mt-4 md:mt-0 mx-auto md:mx-0">
-          <Link href="/">
-          <button className='px-7 py-3 rounded-full bg-[#CAFF33] text-black text-xl cursor-pointer mt-[2rem]'>Open Account</button>
+        <div className="w-fit">
+          <Link href="/signup">
+            <button className='px-7 py-3 rounded-full bg-primary text-primary-foreground text-xl cursor-pointer font-medium border border-transparent hover:shadow-lg transition-shadow'>Get Started Free</button>
           </Link>
         </div>
       </div>
-      </div>
+    </section>
   )
 }
 
